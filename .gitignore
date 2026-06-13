@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Среды разработки
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# ОС
+Thumbs.db
+desktop.ini
+.DS_Store
